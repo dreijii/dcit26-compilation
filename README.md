@@ -5,6 +5,7 @@ A compilation of React Native examples for the course DCIT 26 – Application De
 ## Snacks
 
 *https://snack.expo.dev/@makuuu/delapaz_lab1
+
 *https://snack.expo.dev/@makuuu/delapaz_lab2
 *https://snack.expo.dev/@makuuu/delapaz_lab3
 *https://snack.expo.dev/@makuuu/delapaz_lab4
